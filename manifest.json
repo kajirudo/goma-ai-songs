@@ -1,377 +1,410 @@
 {
-  "description": "AI-generated original songs supplied by Goma DJ. Vocal songs (ACE-Step 1.5, English lyrics) come as a set of a DJ intro (Puck voice) plus the song; instrumental tracks (lo-fi / chiptune BGM) are song-only. Each entry carries a shelf tag (用途別の棚) so other projects can reuse tracks by purpose.",
-  "name": "goma-ai-songs",
-  "sets": [
-    {
-      "id": "friday-wind",
-      "intro": "intros/friday-wind.mp3",
-      "note": "First song of the series.",
-      "scene": "Friday-night release; mid-tempo J-rock ballad feel",
-      "song": "songs/friday-wind.mp3",
-      "song_seconds": 69,
-      "title": "Friday Wind"
-    },
-    {
-      "id": "saturday-sun",
-      "intro": "intros/saturday-sun.mp3",
-      "note": "",
-      "scene": "Saturday morning; fast, bright, driving rock",
-      "song": "songs/saturday-sun.mp3",
-      "song_seconds": 58,
-      "title": "Saturday Sun"
-    },
-    {
-      "id": "morning-light",
-      "intro": "intros/morning-light.mp3",
-      "note": "",
-      "scene": "Weekday-morning commute; groovy dance pop",
-      "song": "songs/morning-light.mp3",
-      "song_seconds": 58,
-      "title": "Morning Light"
-    },
-    {
-      "id": "midweek-light",
-      "intro": "intros/midweek-light.mp3",
-      "note": "",
-      "scene": "Midweek morning; mellow morning pop, BPM 112, C major",
-      "song": "songs/midweek-light.mp3",
-      "song_seconds": 57,
-      "title": "Midweek Light"
-    },
-    {
-      "id": "wednesday-sky",
-      "intro": "intros/wednesday-sky.mp3",
-      "note": "",
-      "scene": "Wednesday morning; bright pop rock, BPM 128, G major",
-      "song": "songs/wednesday-sky.mp3",
-      "song_seconds": 58,
-      "title": "Wednesday Sky"
-    },
-    {
-      "id": "thursday-road",
-      "intro": "intros/thursday-road.mp3",
-      "note": "70% taste slot (Mr.Children DNA)",
-      "scene": "Thursday morning; mid-tempo J-pop rock ballad, quiet verse opening into a big chorus, BPM 108, D major",
-      "song": "songs/thursday-road.mp3",
-      "song_seconds": 60,
-      "title": "Thursday Road"
-    },
-    {
-      "id": "morning-drive",
-      "intro": "intros/morning-drive.mp3",
-      "note": "20% adjacent slot (L'Arc-en-Ciel / Hikaru Utada DNA)",
-      "scene": "Friday morning; bright driving pop rock, BPM 126, G major",
-      "song": "songs/morning-drive.mp3",
-      "song_seconds": 60,
-      "title": "Morning Drive"
-    },
-    {
-      "id": "golden-hour-walk",
-      "intro": "intros/golden-hour-walk.mp3",
-      "note": "10% experimental slot",
-      "scene": "Golden-hour morning walk; gentle acoustic folk pop with harmonica, BPM 96, C major",
-      "song": "songs/golden-hour-walk.mp3",
-      "song_seconds": 60,
-      "title": "Golden Hour Walk"
-    },
-    {
-      "id": "monday-rise",
-      "intro": "intros/monday-rise.mp3",
-      "note": "70% taste slot (Mr.Children DNA)",
-      "scene": "Monday morning; mid-tempo J-pop rock, BPM 110, D major",
-      "song": "songs/monday-rise.mp3",
-      "song_seconds": 60,
-      "title": "Monday Rise"
-    },
-    {
-      "id": "tuesday-lights",
-      "intro": "intros/tuesday-lights.mp3",
-      "note": "20% adjacent slot (dance pop)",
-      "scene": "Tuesday morning; dance pop, BPM 122, A major",
-      "song": "songs/tuesday-lights.mp3",
-      "song_seconds": 60,
-      "title": "Tuesday Lights"
-    },
-    {
-      "id": "wednesday-breeze",
-      "intro": "intros/wednesday-breeze.mp3",
-      "note": "10% experimental slot (bossa nova)",
-      "scene": "Wednesday morning; gentle bossa nova, 4/4, BPM 100, C major",
-      "song": "songs/wednesday-breeze.mp3",
-      "song_seconds": 60,
-      "title": "Wednesday Breeze"
-    },
-    {
-      "id": "thursday-morning",
-      "intro": "intros/thursday-morning.mp3",
-      "note": "70% taste slot (Mr.Children DNA)",
-      "scene": "Thursday morning; mid-tempo J-pop rock ballad, quiet verse opening into a big chorus, BPM 108, D major",
-      "song": "songs/thursday-morning.mp3",
-      "song_seconds": 60,
-      "title": "Thursday Morning"
-    },
-    {
-      "id": "friday-morning",
-      "intro": "intros/friday-morning.mp3",
-      "note": "20% adjacent slot (L'Arc-en-Ciel / Hikaru Utada DNA)",
-      "scene": "Friday morning; bright driving pop rock, BPM 126, G major",
-      "song": "songs/friday-morning.mp3",
-      "song_seconds": 60,
-      "title": "Friday Morning"
-    },
-    {
-      "id": "saturday-groove",
-      "intro": "intros/saturday-groove.mp3",
-      "note": "10% experimental slot (reggae)",
-      "scene": "Saturday morning; gentle reggae groove, 4/4, BPM 92, A major",
-      "song": "songs/saturday-groove.mp3",
-      "song_seconds": 60,
-      "title": "Saturday Groove"
-    },
-    {
-      "id": "saturday-morning",
-      "intro": "intros/saturday-morning.mp3",
-      "note": "70% taste slot (Mr.Children DNA)",
-      "scene": "Saturday morning; relaxed mid-tempo J-pop rock ballad, quiet verse opening into a warm chorus, BPM 108, D major",
-      "song": "songs/saturday-morning.mp3",
-      "song_seconds": 60,
-      "title": "Saturday Morning"
-    },
-    {
-      "id": "monday-shine",
-      "intro": "intros/monday-shine.mp3",
-      "note": "70% taste slot (Mr.Children DNA)",
-      "scene": "Monday morning; mid-tempo J-pop rock ballad, quiet verse opening into a big hopeful chorus, BPM 108, D major. First 3-minute song of the series",
-      "song": "songs/monday-shine.mp3",
-      "song_seconds": 180,
-      "title": "Monday Shine"
-    },
-    {
-      "id": "tuesday-glow",
-      "intro": "intros/tuesday-glow.mp3",
-      "note": "20% adjacent slot (dance pop)",
-      "scene": "Tuesday morning; upbeat dance pop with groovy bass and bright synths, BPM 122, A major",
-      "song": "songs/tuesday-glow.mp3",
-      "song_seconds": 180,
-      "title": "Tuesday Glow"
-    },
-    {
-      "id": "wednesday-rain",
-      "intro": "intros/wednesday-rain.mp3",
-      "note": "10% experimental slot (soul / R&B)",
-      "scene": "Wednesday morning; soulful slow R&B groove with warm electric piano, BPM 88, C major",
-      "song": "songs/wednesday-rain.mp3",
-      "song_seconds": 180,
-      "title": "Wednesday Rain"
-    },
-    {
-      "id": "thursday-shine",
-      "intro": "intros/thursday-shine.mp3",
-      "note": "70% taste slot (Mr.Children DNA)",
-      "scene": "Thursday morning; mid-tempo J-pop rock ballad, quiet verse opening into a big hopeful chorus, BPM 108, D major",
-      "shelf": "朝・目覚め",
-      "song": "songs/thursday-shine.mp3",
-      "song_seconds": 180,
-      "title": "Thursday Shine",
-      "vocal": true
-    },
-    {
-      "id": "friday-gold",
-      "intro": "intros/friday-gold.mp3",
-      "note": "20% adjacent slot (driving pop rock)",
-      "scene": "Friday morning; upbeat driving pop rock with groovy bass and bright guitars, BPM 126, G major",
-      "shelf": "ドライブ・移動",
-      "song": "songs/friday-gold.mp3",
-      "song_seconds": 180,
-      "title": "Friday Gold",
-      "vocal": true
-    },
-    {
-      "id": "saturday-swing",
-      "intro": "intros/saturday-swing.mp3",
-      "note": "10% experimental slot (jazz swing)",
-      "scene": "Saturday morning; light jazz swing with walking bass and brass, BPM 120, F major",
-      "shelf": "夜・ゆったり",
-      "song": "songs/saturday-swing.mp3",
-      "song_seconds": 180,
-      "title": "Saturday Swing",
-      "vocal": true
-    },
-    {
-      "id": "focus-flow",
-      "intro": null,
-      "note": "20% adjacent slot (lo-fi instrumental BGM)",
-      "scene": "Instrumental, no vocals; lo-fi chill beat with soft electric piano and vinyl crackle, BPM 82, C major - background music for work/study videos and streams",
-      "shelf": "作業・集中",
-      "song": "songs/focus-flow.mp3",
-      "song_seconds": 180,
-      "title": "Focus Flow",
-      "vocal": false
-    },
-    {
-      "id": "pixel-quest",
-      "intro": null,
-      "note": "10% experimental slot (chiptune instrumental)",
-      "scene": "Instrumental, no vocals; chiptune 8-bit synth melody, loop-friendly RPG field theme, BPM 140, A minor - for game projects and streams",
-      "shelf": "ゲーム・配信",
-      "song": "songs/pixel-quest.mp3",
-      "song_seconds": 180,
-      "title": "Pixel Quest",
-      "vocal": false
-    },
-    {
-      "hero_id": "HERO_001",
-      "id": "burn-the-old-world",
-      "intro": null,
-      "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
-      "scene": "Oda Nobunaga theme; Sengoku rock with taiko drums and shakuhachi over electric guitars - Okehazama, Nagashino, unification of Japan, BPM 120, D minor",
-      "shelf": "歴史・人物",
-      "song": "songs/burn-the-old-world.mp3",
-      "song_seconds": 180,
-      "title": "Burn the Old World",
-      "vocal": true
-    },
-    {
-      "hero_id": "HERO_002",
-      "id": "over-the-alps",
-      "intro": null,
-      "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
-      "scene": "Hannibal Barca theme; epic orchestral march with frame drums - the Alps crossing with war elephants and Cannae, BPM 100, C minor",
-      "shelf": "歴史・人物",
-      "song": "songs/over-the-alps.mp3",
-      "song_seconds": 180,
-      "title": "Over the Alps",
-      "vocal": true
-    },
-    {
-      "hero_id": "HERO_003",
-      "id": "raise-the-banner",
-      "intro": null,
-      "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
-      "scene": "Joan of Arc theme; medieval chant meets symphonic rock, female vocal and choir - Orleans and the coronation at Reims, BPM 110, E minor",
-      "shelf": "歴史・人物",
-      "song": "songs/raise-the-banner.mp3",
-      "song_seconds": 180,
-      "title": "Raise the Banner",
-      "vocal": true
-    },
-    {
-      "hero_id": "HERO_004",
-      "id": "emperor-of-san-francisco",
-      "intro": null,
-      "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
-      "scene": "Emperor Norton I theme; cheerful ragtime / vaudeville with honky-tonk piano - the self-proclaimed emperor beloved by San Francisco, BPM 122, C major",
-      "shelf": "歴史・人物",
-      "song": "songs/emperor-of-san-francisco.mp3",
-      "song_seconds": 180,
-      "title": "Emperor of San Francisco",
-      "vocal": true
-    },
-    {
-      "hero_id": "HERO_005",
-      "id": "the-quiet-strategist",
-      "intro": null,
-      "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
-      "scene": "Jia Xu theme; quiet dark ballad with guzheng and erhu textures - the shadow strategist of the Three Kingdoms, BPM 80, A minor",
-      "shelf": "歴史・人物",
-      "song": "songs/the-quiet-strategist.mp3",
-      "song_seconds": 180,
-      "title": "The Quiet Strategist",
-      "vocal": true
-    },
-    {
-      "hero_id": "HERO_006",
-      "id": "the-mad-monk",
-      "intro": null,
-      "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
-      "scene": "Grigori Rasputin theme; dark folk rock with balalaika-style strings - the mystical healer of late Imperial Russia, BPM 100, D minor",
-      "shelf": "歴史・人物",
-      "song": "songs/the-mad-monk.mp3",
-      "song_seconds": 180,
-      "title": "The Mad Monk",
-      "vocal": true
-    },
-    {
-      "hero_id": "HERO_007",
-      "id": "queen-of-the-desert",
-      "intro": null,
-      "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
-      "scene": "Zenobia theme; epic desert rock with oud and duduk, powerful female vocal - the queen of Palmyra who challenged Rome, BPM 105, E minor",
-      "shelf": "歴史・人物",
-      "song": "songs/queen-of-the-desert.mp3",
-      "song_seconds": 180,
-      "title": "Queen of the Desert",
-      "vocal": true
-    },
-    {
-      "hero_id": "HERO_008",
-      "id": "man-of-lightning",
-      "intro": null,
-      "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
-      "scene": "Nikola Tesla theme; electronic rock with pulsing synthesizers - alternating current, Niagara and Wardenclyffe, BPM 128, A minor",
-      "shelf": "歴史・人物",
-      "song": "songs/man-of-lightning.mp3",
-      "song_seconds": 180,
-      "title": "Man of Lightning",
-      "vocal": true
-    },
-    {
-      "hero_id": "HERO_009",
-      "id": "buffalo-horns",
-      "intro": null,
-      "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
-      "scene": "Shaka Zulu theme; African drums and group chants - the buffalo horns formation and the warrior king, BPM 110, E minor",
-      "shelf": "歴史・人物",
-      "song": "songs/buffalo-horns.mp3",
-      "song_seconds": 180,
-      "title": "Buffalo Horns",
-      "vocal": true
-    },
-    {
-      "hero_id": "HERO_010",
-      "id": "flower-and-song",
-      "intro": null,
-      "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
-      "scene": "Nezahualcoyotl theme; contemplative ballad with native flutes and hand drums - the poet-king of Texcoco, BPM 90, D minor",
-      "shelf": "歴史・人物",
-      "song": "songs/flower-and-song.mp3",
-      "song_seconds": 180,
-      "title": "Flower and Song",
-      "vocal": true
-    },
-    {
-      "id": "monday-horizon",
-      "intro": "intros/monday-horizon.mp3",
-      "note": "70% taste slot (Mr.Children DNA)",
-      "scene": "Monday morning; mid-tempo J-pop rock ballad, quiet verse opening into a big hopeful chorus, BPM 108, D major",
-      "shelf": "朝・目覚め",
-      "song": "songs/monday-horizon.mp3",
-      "song_seconds": 180,
-      "title": "Monday Horizon",
-      "vocal": true
-    },
-    {
-      "id": "tuesday-bloom",
-      "intro": "intros/tuesday-bloom.mp3",
-      "note": "20% adjacent slot (dance pop)",
-      "scene": "Tuesday morning; upbeat dance pop with groovy bass and sparkling synths, BPM 122, A major",
-      "shelf": "朝・目覚め",
-      "song": "songs/tuesday-bloom.mp3",
-      "song_seconds": 180,
-      "title": "Tuesday Bloom",
-      "vocal": true
-    },
-    {
-      "id": "wednesday-snowfall",
-      "intro": "intros/wednesday-snowfall.mp3",
-      "note": "10% experimental slot (winter ballad)",
-      "scene": "Wednesday morning; gentle winter ballad with soft piano and strings, BPM 92, C major",
-      "shelf": "季節・イベント",
-      "song": "songs/wednesday-snowfall.mp3",
-      "song_seconds": 180,
-      "title": "Wednesday Snowfall",
-      "vocal": true
-    }
-  ],
-  "updated": "2026-11-25"
+ "description": "AI-generated original songs supplied by Goma DJ. Vocal songs (ACE-Step 1.5, English lyrics) come as a set of a DJ intro (Puck voice) plus the song; instrumental tracks (lo-fi / chiptune BGM) are song-only. Each entry carries a shelf tag (用途別の棚) so other projects can reuse tracks by purpose.",
+ "name": "goma-ai-songs",
+ "sets": [
+  {
+   "id": "friday-wind",
+   "intro": "intros/friday-wind.mp3",
+   "note": "First song of the series.",
+   "scene": "Friday-night release; mid-tempo J-rock ballad feel",
+   "song": "songs/friday-wind.mp3",
+   "song_seconds": 69,
+   "title": "Friday Wind"
+  },
+  {
+   "id": "saturday-sun",
+   "intro": "intros/saturday-sun.mp3",
+   "note": "",
+   "scene": "Saturday morning; fast, bright, driving rock",
+   "song": "songs/saturday-sun.mp3",
+   "song_seconds": 58,
+   "title": "Saturday Sun"
+  },
+  {
+   "id": "morning-light",
+   "intro": "intros/morning-light.mp3",
+   "note": "",
+   "scene": "Weekday-morning commute; groovy dance pop",
+   "song": "songs/morning-light.mp3",
+   "song_seconds": 58,
+   "title": "Morning Light"
+  },
+  {
+   "id": "midweek-light",
+   "intro": "intros/midweek-light.mp3",
+   "note": "",
+   "scene": "Midweek morning; mellow morning pop, BPM 112, C major",
+   "song": "songs/midweek-light.mp3",
+   "song_seconds": 57,
+   "title": "Midweek Light"
+  },
+  {
+   "id": "wednesday-sky",
+   "intro": "intros/wednesday-sky.mp3",
+   "note": "",
+   "scene": "Wednesday morning; bright pop rock, BPM 128, G major",
+   "song": "songs/wednesday-sky.mp3",
+   "song_seconds": 58,
+   "title": "Wednesday Sky"
+  },
+  {
+   "id": "thursday-road",
+   "intro": "intros/thursday-road.mp3",
+   "note": "70% taste slot (Mr.Children DNA)",
+   "scene": "Thursday morning; mid-tempo J-pop rock ballad, quiet verse opening into a big chorus, BPM 108, D major",
+   "song": "songs/thursday-road.mp3",
+   "song_seconds": 60,
+   "title": "Thursday Road"
+  },
+  {
+   "id": "morning-drive",
+   "intro": "intros/morning-drive.mp3",
+   "note": "20% adjacent slot (L'Arc-en-Ciel / Hikaru Utada DNA)",
+   "scene": "Friday morning; bright driving pop rock, BPM 126, G major",
+   "song": "songs/morning-drive.mp3",
+   "song_seconds": 60,
+   "title": "Morning Drive"
+  },
+  {
+   "id": "golden-hour-walk",
+   "intro": "intros/golden-hour-walk.mp3",
+   "note": "10% experimental slot",
+   "scene": "Golden-hour morning walk; gentle acoustic folk pop with harmonica, BPM 96, C major",
+   "song": "songs/golden-hour-walk.mp3",
+   "song_seconds": 60,
+   "title": "Golden Hour Walk"
+  },
+  {
+   "id": "monday-rise",
+   "intro": "intros/monday-rise.mp3",
+   "note": "70% taste slot (Mr.Children DNA)",
+   "scene": "Monday morning; mid-tempo J-pop rock, BPM 110, D major",
+   "song": "songs/monday-rise.mp3",
+   "song_seconds": 60,
+   "title": "Monday Rise"
+  },
+  {
+   "id": "tuesday-lights",
+   "intro": "intros/tuesday-lights.mp3",
+   "note": "20% adjacent slot (dance pop)",
+   "scene": "Tuesday morning; dance pop, BPM 122, A major",
+   "song": "songs/tuesday-lights.mp3",
+   "song_seconds": 60,
+   "title": "Tuesday Lights"
+  },
+  {
+   "id": "wednesday-breeze",
+   "intro": "intros/wednesday-breeze.mp3",
+   "note": "10% experimental slot (bossa nova)",
+   "scene": "Wednesday morning; gentle bossa nova, 4/4, BPM 100, C major",
+   "song": "songs/wednesday-breeze.mp3",
+   "song_seconds": 60,
+   "title": "Wednesday Breeze"
+  },
+  {
+   "id": "thursday-morning",
+   "intro": "intros/thursday-morning.mp3",
+   "note": "70% taste slot (Mr.Children DNA)",
+   "scene": "Thursday morning; mid-tempo J-pop rock ballad, quiet verse opening into a big chorus, BPM 108, D major",
+   "song": "songs/thursday-morning.mp3",
+   "song_seconds": 60,
+   "title": "Thursday Morning"
+  },
+  {
+   "id": "friday-morning",
+   "intro": "intros/friday-morning.mp3",
+   "note": "20% adjacent slot (L'Arc-en-Ciel / Hikaru Utada DNA)",
+   "scene": "Friday morning; bright driving pop rock, BPM 126, G major",
+   "song": "songs/friday-morning.mp3",
+   "song_seconds": 60,
+   "title": "Friday Morning"
+  },
+  {
+   "id": "saturday-groove",
+   "intro": "intros/saturday-groove.mp3",
+   "note": "10% experimental slot (reggae)",
+   "scene": "Saturday morning; gentle reggae groove, 4/4, BPM 92, A major",
+   "song": "songs/saturday-groove.mp3",
+   "song_seconds": 60,
+   "title": "Saturday Groove"
+  },
+  {
+   "id": "saturday-morning",
+   "intro": "intros/saturday-morning.mp3",
+   "note": "70% taste slot (Mr.Children DNA)",
+   "scene": "Saturday morning; relaxed mid-tempo J-pop rock ballad, quiet verse opening into a warm chorus, BPM 108, D major",
+   "song": "songs/saturday-morning.mp3",
+   "song_seconds": 60,
+   "title": "Saturday Morning"
+  },
+  {
+   "id": "monday-shine",
+   "intro": "intros/monday-shine.mp3",
+   "note": "70% taste slot (Mr.Children DNA)",
+   "scene": "Monday morning; mid-tempo J-pop rock ballad, quiet verse opening into a big hopeful chorus, BPM 108, D major. First 3-minute song of the series",
+   "song": "songs/monday-shine.mp3",
+   "song_seconds": 180,
+   "title": "Monday Shine"
+  },
+  {
+   "id": "tuesday-glow",
+   "intro": "intros/tuesday-glow.mp3",
+   "note": "20% adjacent slot (dance pop)",
+   "scene": "Tuesday morning; upbeat dance pop with groovy bass and bright synths, BPM 122, A major",
+   "song": "songs/tuesday-glow.mp3",
+   "song_seconds": 180,
+   "title": "Tuesday Glow"
+  },
+  {
+   "id": "wednesday-rain",
+   "intro": "intros/wednesday-rain.mp3",
+   "note": "10% experimental slot (soul / R&B)",
+   "scene": "Wednesday morning; soulful slow R&B groove with warm electric piano, BPM 88, C major",
+   "song": "songs/wednesday-rain.mp3",
+   "song_seconds": 180,
+   "title": "Wednesday Rain"
+  },
+  {
+   "id": "thursday-shine",
+   "intro": "intros/thursday-shine.mp3",
+   "note": "70% taste slot (Mr.Children DNA)",
+   "scene": "Thursday morning; mid-tempo J-pop rock ballad, quiet verse opening into a big hopeful chorus, BPM 108, D major",
+   "shelf": "朝・目覚め",
+   "song": "songs/thursday-shine.mp3",
+   "song_seconds": 180,
+   "title": "Thursday Shine",
+   "vocal": true
+  },
+  {
+   "id": "friday-gold",
+   "intro": "intros/friday-gold.mp3",
+   "note": "20% adjacent slot (driving pop rock)",
+   "scene": "Friday morning; upbeat driving pop rock with groovy bass and bright guitars, BPM 126, G major",
+   "shelf": "ドライブ・移動",
+   "song": "songs/friday-gold.mp3",
+   "song_seconds": 180,
+   "title": "Friday Gold",
+   "vocal": true
+  },
+  {
+   "id": "saturday-swing",
+   "intro": "intros/saturday-swing.mp3",
+   "note": "10% experimental slot (jazz swing)",
+   "scene": "Saturday morning; light jazz swing with walking bass and brass, BPM 120, F major",
+   "shelf": "夜・ゆったり",
+   "song": "songs/saturday-swing.mp3",
+   "song_seconds": 180,
+   "title": "Saturday Swing",
+   "vocal": true
+  },
+  {
+   "id": "focus-flow",
+   "intro": null,
+   "note": "20% adjacent slot (lo-fi instrumental BGM)",
+   "scene": "Instrumental, no vocals; lo-fi chill beat with soft electric piano and vinyl crackle, BPM 82, C major - background music for work/study videos and streams",
+   "shelf": "作業・集中",
+   "song": "songs/focus-flow.mp3",
+   "song_seconds": 180,
+   "title": "Focus Flow",
+   "vocal": false
+  },
+  {
+   "id": "pixel-quest",
+   "intro": null,
+   "note": "10% experimental slot (chiptune instrumental)",
+   "scene": "Instrumental, no vocals; chiptune 8-bit synth melody, loop-friendly RPG field theme, BPM 140, A minor - for game projects and streams",
+   "shelf": "ゲーム・配信",
+   "song": "songs/pixel-quest.mp3",
+   "song_seconds": 180,
+   "title": "Pixel Quest",
+   "vocal": false
+  },
+  {
+   "hero_id": "HERO_001",
+   "id": "burn-the-old-world",
+   "intro": null,
+   "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
+   "scene": "Oda Nobunaga theme; Sengoku rock with taiko drums and shakuhachi over electric guitars - Okehazama, Nagashino, unification of Japan, BPM 120, D minor",
+   "shelf": "歴史・人物",
+   "song": "songs/burn-the-old-world.mp3",
+   "song_seconds": 180,
+   "title": "Burn the Old World",
+   "vocal": true
+  },
+  {
+   "hero_id": "HERO_002",
+   "id": "over-the-alps",
+   "intro": null,
+   "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
+   "scene": "Hannibal Barca theme; epic orchestral march with frame drums - the Alps crossing with war elephants and Cannae, BPM 100, C minor",
+   "shelf": "歴史・人物",
+   "song": "songs/over-the-alps.mp3",
+   "song_seconds": 180,
+   "title": "Over the Alps",
+   "vocal": true
+  },
+  {
+   "hero_id": "HERO_003",
+   "id": "raise-the-banner",
+   "intro": null,
+   "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
+   "scene": "Joan of Arc theme; medieval chant meets symphonic rock, female vocal and choir - Orleans and the coronation at Reims, BPM 110, E minor",
+   "shelf": "歴史・人物",
+   "song": "songs/raise-the-banner.mp3",
+   "song_seconds": 180,
+   "title": "Raise the Banner",
+   "vocal": true
+  },
+  {
+   "hero_id": "HERO_004",
+   "id": "emperor-of-san-francisco",
+   "intro": null,
+   "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
+   "scene": "Emperor Norton I theme; cheerful ragtime / vaudeville with honky-tonk piano - the self-proclaimed emperor beloved by San Francisco, BPM 122, C major",
+   "shelf": "歴史・人物",
+   "song": "songs/emperor-of-san-francisco.mp3",
+   "song_seconds": 180,
+   "title": "Emperor of San Francisco",
+   "vocal": true
+  },
+  {
+   "hero_id": "HERO_005",
+   "id": "the-quiet-strategist",
+   "intro": null,
+   "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
+   "scene": "Jia Xu theme; quiet dark ballad with guzheng and erhu textures - the shadow strategist of the Three Kingdoms, BPM 80, A minor",
+   "shelf": "歴史・人物",
+   "song": "songs/the-quiet-strategist.mp3",
+   "song_seconds": 180,
+   "title": "The Quiet Strategist",
+   "vocal": true
+  },
+  {
+   "hero_id": "HERO_006",
+   "id": "the-mad-monk",
+   "intro": null,
+   "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
+   "scene": "Grigori Rasputin theme; dark folk rock with balalaika-style strings - the mystical healer of late Imperial Russia, BPM 100, D minor",
+   "shelf": "歴史・人物",
+   "song": "songs/the-mad-monk.mp3",
+   "song_seconds": 180,
+   "title": "The Mad Monk",
+   "vocal": true
+  },
+  {
+   "hero_id": "HERO_007",
+   "id": "queen-of-the-desert",
+   "intro": null,
+   "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
+   "scene": "Zenobia theme; epic desert rock with oud and duduk, powerful female vocal - the queen of Palmyra who challenged Rome, BPM 105, E minor",
+   "shelf": "歴史・人物",
+   "song": "songs/queen-of-the-desert.mp3",
+   "song_seconds": 180,
+   "title": "Queen of the Desert",
+   "vocal": true
+  },
+  {
+   "hero_id": "HERO_008",
+   "id": "man-of-lightning",
+   "intro": null,
+   "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
+   "scene": "Nikola Tesla theme; electronic rock with pulsing synthesizers - alternating current, Niagara and Wardenclyffe, BPM 128, A minor",
+   "shelf": "歴史・人物",
+   "song": "songs/man-of-lightning.mp3",
+   "song_seconds": 180,
+   "title": "Man of Lightning",
+   "vocal": true
+  },
+  {
+   "hero_id": "HERO_009",
+   "id": "buffalo-horns",
+   "intro": null,
+   "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
+   "scene": "Shaka Zulu theme; African drums and group chants - the buffalo horns formation and the warrior king, BPM 110, E minor",
+   "shelf": "歴史・人物",
+   "song": "songs/buffalo-horns.mp3",
+   "song_seconds": 180,
+   "title": "Buffalo Horns",
+   "vocal": true
+  },
+  {
+   "hero_id": "HERO_010",
+   "id": "flower-and-song",
+   "intro": null,
+   "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
+   "scene": "Nezahualcoyotl theme; contemplative ballad with native flutes and hand drums - the poet-king of Texcoco, BPM 90, D minor",
+   "shelf": "歴史・人物",
+   "song": "songs/flower-and-song.mp3",
+   "song_seconds": 180,
+   "title": "Flower and Song",
+   "vocal": true
+  },
+  {
+   "id": "monday-horizon",
+   "intro": "intros/monday-horizon.mp3",
+   "note": "70% taste slot (Mr.Children DNA)",
+   "scene": "Monday morning; mid-tempo J-pop rock ballad, quiet verse opening into a big hopeful chorus, BPM 108, D major",
+   "shelf": "朝・目覚め",
+   "song": "songs/monday-horizon.mp3",
+   "song_seconds": 180,
+   "title": "Monday Horizon",
+   "vocal": true
+  },
+  {
+   "id": "tuesday-bloom",
+   "intro": "intros/tuesday-bloom.mp3",
+   "note": "20% adjacent slot (dance pop)",
+   "scene": "Tuesday morning; upbeat dance pop with groovy bass and sparkling synths, BPM 122, A major",
+   "shelf": "朝・目覚め",
+   "song": "songs/tuesday-bloom.mp3",
+   "song_seconds": 180,
+   "title": "Tuesday Bloom",
+   "vocal": true
+  },
+  {
+   "id": "wednesday-snowfall",
+   "intro": "intros/wednesday-snowfall.mp3",
+   "note": "10% experimental slot (winter ballad)",
+   "scene": "Wednesday morning; gentle winter ballad with soft piano and strings, BPM 92, C major",
+   "shelf": "季節・イベント",
+   "song": "songs/wednesday-snowfall.mp3",
+   "song_seconds": 180,
+   "title": "Wednesday Snowfall",
+   "vocal": true
+  },
+  {
+   "id": "thursday-ember",
+   "title": "Thursday Ember",
+   "song": "songs/thursday-ember.mp3",
+   "intro": "intros/thursday-ember.mp3",
+   "song_seconds": 180,
+   "vocal": true,
+   "shelf": "朝・目覚め",
+   "scene": "Thursday morning; quiet verse opening into a big hopeful chorus, BPM 108, D major",
+   "note": "70% taste slot (Mr.Children-style J-rock ballad)"
+  },
+  {
+   "id": "friday-drive",
+   "title": "Friday Drive",
+   "song": "songs/friday-drive.mp3",
+   "intro": "intros/friday-drive.mp3",
+   "song_seconds": 180,
+   "vocal": true,
+   "shelf": "ドライブ・移動",
+   "scene": "Friday morning; upbeat drive pop rock with driving guitars and steady drums, BPM 126, G major",
+   "note": "20% adjacent slot (driving pop rock)"
+  },
+  {
+   "id": "saturday-starlight",
+   "title": "Saturday Starlight",
+   "song": "songs/saturday-starlight.mp3",
+   "intro": "intros/saturday-starlight.mp3",
+   "song_seconds": 180,
+   "vocal": true,
+   "shelf": "夜・ゆったり",
+   "scene": "Saturday morning; gentle acoustic folk ballad with acoustic guitar and warm strings, BPM 100, C major",
+   "note": "10% experimental slot (gentle folk ballad)"
+  }
+ ],
+ "updated": "2026-12-05"
 }
