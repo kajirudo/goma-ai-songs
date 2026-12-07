@@ -456,7 +456,20 @@
       "song_seconds": 180,
       "title": "Crown of Camelot",
       "vocal": false
+    },
+    {
+      "hero_id": "HERO_012",
+      "id": "the-grand-march",
+      "instrumental": true,
+      "intro": null,
+      "note": "Historical figure game BGM (batch: game 1; third attempt with a non-march arrangement, approved by the user on 2026-12-07). Instrumental, no intro.",
+      "scene": "Napoleon theme; instrumental game BGM for a strategy map / advance - driving low string ostinato with a deep timpani pulse and a single mournful solo cello line, tense and dignified, no march rhythm, loop-friendly, BPM 100, D minor",
+      "shelf": "ゲーム・配信",
+      "song": "songs/the-grand-march.mp3",
+      "song_seconds": 180,
+      "title": "The Grand March",
+      "vocal": false
     }
   ],
-  "updated": "2026-12-05"
+  "updated": "2026-12-07"
 }
