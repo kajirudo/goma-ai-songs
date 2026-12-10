@@ -469,6 +469,39 @@
       "song_seconds": 180,
       "title": "The Grand March",
       "vocal": false
+    },
+    {
+      "id": "monday-lantern",
+      "title": "Monday Lantern",
+      "song": "songs/monday-lantern.mp3",
+      "intro": "intros/monday-lantern.mp3",
+      "song_seconds": 180,
+      "vocal": true,
+      "shelf": "朝・目覚め",
+      "scene": "Monday morning; quiet verse opening into a big hopeful chorus, BPM 108, D major",
+      "note": "70% taste slot (Mr.Children-style J-rock ballad)"
+    },
+    {
+      "id": "tuesday-harbor",
+      "title": "Tuesday Harbor",
+      "song": "songs/tuesday-harbor.mp3",
+      "intro": "intros/tuesday-harbor.mp3",
+      "song_seconds": 180,
+      "vocal": true,
+      "shelf": "朝・目覚め／ドライブ・移動",
+      "scene": "Tuesday morning; city pop with funk guitar, harbor in the morning, BPM 118, G major",
+      "note": "20% adjacent slot (city pop / funk guitar)"
+    },
+    {
+      "id": "wednesday-evergreen",
+      "title": "Wednesday Evergreen",
+      "song": "songs/wednesday-evergreen.mp3",
+      "intro": "intros/wednesday-evergreen.mp3",
+      "song_seconds": 180,
+      "vocal": true,
+      "shelf": "夜・ゆったり／朝・目覚め",
+      "scene": "Wednesday morning; gentle acoustic folk ballad, winter evergreen, BPM 96, C major",
+      "note": "10% experimental slot (acoustic folk ballad)"
     }
   ],
   "updated": "2026-12-07"
