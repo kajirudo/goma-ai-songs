@@ -234,8 +234,8 @@
     {
       "hero_id": "HERO_002",
       "id": "over-the-alps",
-      "intro": null,
-      "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
+      "intro": "intros/over-the-alps.mp3",
+      "note": "Puck DJ intro with a short Hannibal explainer (intro-30, 30.4s), recorded 2026-12-10 for radio use 2026-12-11.",
       "scene": "Hannibal Barca theme; epic orchestral march with frame drums - the Alps crossing with war elephants and Cannae, BPM 100, C minor",
       "shelf": "歴史・人物",
       "song": "songs/over-the-alps.mp3",
@@ -246,8 +246,8 @@
     {
       "hero_id": "HERO_003",
       "id": "raise-the-banner",
-      "intro": null,
-      "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
+      "intro": "intros/raise-the-banner.mp3",
+      "note": "Puck DJ intro with a short Joan of Arc explainer (intro-31, 29.6s), recorded 2026-12-10 for radio use 2026-12-12.",
       "scene": "Joan of Arc theme; medieval chant meets symphonic rock, female vocal and choir - Orleans and the coronation at Reims, BPM 110, E minor",
       "shelf": "歴史・人物",
       "song": "songs/raise-the-banner.mp3",
@@ -258,8 +258,8 @@
     {
       "hero_id": "HERO_004",
       "id": "emperor-of-san-francisco",
-      "intro": null,
-      "note": "Historical figure theme song (batch: history 1). Intro not yet recorded.",
+      "intro": "intros/emperor-of-san-francisco.mp3",
+      "note": "Puck DJ intro with a short Emperor Norton explainer (intro-32, 27.7s), recorded 2026-12-10 for radio use 2026-12-14.",
       "scene": "Emperor Norton I theme; cheerful ragtime / vaudeville with honky-tonk piano - the self-proclaimed emperor beloved by San Francisco, BPM 122, C major",
       "shelf": "歴史・人物",
       "song": "songs/emperor-of-san-francisco.mp3",
@@ -374,36 +374,36 @@
     },
     {
       "id": "thursday-ember",
-      "title": "Thursday Ember",
-      "song": "songs/thursday-ember.mp3",
       "intro": "intros/thursday-ember.mp3",
-      "song_seconds": 180,
-      "vocal": true,
-      "shelf": "朝・目覚め",
+      "note": "70% taste slot (Mr.Children-style J-rock ballad)",
       "scene": "Thursday morning; quiet verse opening into a big hopeful chorus, BPM 108, D major",
-      "note": "70% taste slot (Mr.Children-style J-rock ballad)"
+      "shelf": "朝・目覚め",
+      "song": "songs/thursday-ember.mp3",
+      "song_seconds": 180,
+      "title": "Thursday Ember",
+      "vocal": true
     },
     {
       "id": "friday-drive",
-      "title": "Friday Drive",
-      "song": "songs/friday-drive.mp3",
       "intro": "intros/friday-drive.mp3",
-      "song_seconds": 180,
-      "vocal": true,
-      "shelf": "ドライブ・移動",
+      "note": "20% adjacent slot (driving pop rock)",
       "scene": "Friday morning; upbeat drive pop rock with driving guitars and steady drums, BPM 126, G major",
-      "note": "20% adjacent slot (driving pop rock)"
+      "shelf": "ドライブ・移動",
+      "song": "songs/friday-drive.mp3",
+      "song_seconds": 180,
+      "title": "Friday Drive",
+      "vocal": true
     },
     {
       "id": "saturday-starlight",
-      "title": "Saturday Starlight",
-      "song": "songs/saturday-starlight.mp3",
       "intro": "intros/saturday-starlight.mp3",
-      "song_seconds": 180,
-      "vocal": true,
-      "shelf": "夜・ゆったり",
+      "note": "10% experimental slot (gentle folk ballad)",
       "scene": "Saturday morning; gentle acoustic folk ballad with acoustic guitar and warm strings, BPM 100, C major",
-      "note": "10% experimental slot (gentle folk ballad)"
+      "shelf": "夜・ゆったり",
+      "song": "songs/saturday-starlight.mp3",
+      "song_seconds": 180,
+      "title": "Saturday Starlight",
+      "vocal": true
     },
     {
       "hero_id": "HERO_011",
@@ -472,36 +472,36 @@
     },
     {
       "id": "monday-lantern",
-      "title": "Monday Lantern",
-      "song": "songs/monday-lantern.mp3",
       "intro": "intros/monday-lantern.mp3",
-      "song_seconds": 180,
-      "vocal": true,
-      "shelf": "朝・目覚め",
+      "note": "70% taste slot (Mr.Children-style J-rock ballad)",
       "scene": "Monday morning; quiet verse opening into a big hopeful chorus, BPM 108, D major",
-      "note": "70% taste slot (Mr.Children-style J-rock ballad)"
+      "shelf": "朝・目覚め",
+      "song": "songs/monday-lantern.mp3",
+      "song_seconds": 180,
+      "title": "Monday Lantern",
+      "vocal": true
     },
     {
       "id": "tuesday-harbor",
-      "title": "Tuesday Harbor",
-      "song": "songs/tuesday-harbor.mp3",
       "intro": "intros/tuesday-harbor.mp3",
-      "song_seconds": 180,
-      "vocal": true,
-      "shelf": "朝・目覚め／ドライブ・移動",
+      "note": "20% adjacent slot (city pop / funk guitar)",
       "scene": "Tuesday morning; city pop with funk guitar, harbor in the morning, BPM 118, G major",
-      "note": "20% adjacent slot (city pop / funk guitar)"
+      "shelf": "朝・目覚め／ドライブ・移動",
+      "song": "songs/tuesday-harbor.mp3",
+      "song_seconds": 180,
+      "title": "Tuesday Harbor",
+      "vocal": true
     },
     {
       "id": "wednesday-evergreen",
-      "title": "Wednesday Evergreen",
-      "song": "songs/wednesday-evergreen.mp3",
       "intro": "intros/wednesday-evergreen.mp3",
-      "song_seconds": 180,
-      "vocal": true,
-      "shelf": "夜・ゆったり／朝・目覚め",
+      "note": "10% experimental slot (acoustic folk ballad)",
       "scene": "Wednesday morning; gentle acoustic folk ballad, winter evergreen, BPM 96, C major",
-      "note": "10% experimental slot (acoustic folk ballad)"
+      "shelf": "夜・ゆったり／朝・目覚め",
+      "song": "songs/wednesday-evergreen.mp3",
+      "song_seconds": 180,
+      "title": "Wednesday Evergreen",
+      "vocal": true
     }
   ],
   "updated": "2026-12-07"
