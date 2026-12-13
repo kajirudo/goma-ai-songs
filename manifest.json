@@ -1,5 +1,5 @@
 {
-  "description": "AI-generated original songs supplied by Goma DJ. Vocal songs (ACE-Step 1.5, English lyrics) come as a set of a DJ intro (Puck voice) plus the song; instrumental tracks (lo-fi / chiptune BGM) are song-only. Each entry carries a shelf tag (用途別の棚) so other projects can reuse tracks by purpose.",
+  "description": "AI-generated original songs supplied by Goma DJ. Vocal songs (ACE-Step 1.5 / ACE Music V1 Flash; lyric language varies by song - see each entry's language tag) come as a set of a DJ intro (Puck voice) plus the song; instrumental tracks (lo-fi / chiptune BGM) are song-only. Each entry carries a shelf tag (用途別の棚) so other projects can reuse tracks by purpose. Powered by ACE Music.",
   "name": "goma-ai-songs",
   "sets": [
     {
@@ -502,7 +502,96 @@
       "song_seconds": 180,
       "title": "Wednesday Evergreen",
       "vocal": true
+    },
+    {
+      "hero_id": "HERO_167",
+      "id": "himiko-queen-of-yamatai",
+      "intro": "intros/himiko-queen-of-yamatai.mp3",
+      "language": "ja",
+      "note": "Historical figure theme song (batch: history 2). Generated with ACE Music V1 Flash, Japanese lyrics. Puck DJ intro with a short Himiko explainer (intro-41, 34.0s), recorded 2026-12-13 for radio use 2026-12-22.",
+      "scene": "Himiko theme; mystical symphonic J-rock with koto-like arpeggios and solo violin - the shaman-queen of Yamatai, the gold seal and hundred bronze mirrors from Wei, BPM 97, Ab major",
+      "shelf": "歴史・人物",
+      "song": "songs/himiko-queen-of-yamatai.mp3",
+      "song_seconds": 180,
+      "title": "Himiko, Queen of Yamatai",
+      "vocal": true
+    },
+    {
+      "hero_id": "HERO_832",
+      "id": "ride-of-the-khan",
+      "intro": "intros/ride-of-the-khan.mp3",
+      "language": "en",
+      "note": "Historical figure theme song (batch: history 2). Generated with ACE Music V1 Flash, English lyrics (Mongolian not supported). Puck DJ intro with a short Genghis Khan explainer (intro-42, 28.7s), recorded 2026-12-13 for radio use 2026-12-23.",
+      "scene": "Genghis Khan theme; epic steppe war song - the unification of the Mongol tribes and the ride across Eurasia",
+      "shelf": "歴史・人物",
+      "song": "songs/ride-of-the-khan.mp3",
+      "song_seconds": 180,
+      "title": "Ride of the Khan",
+      "vocal": true
+    },
+    {
+      "id": "dance-of-the-dawn",
+      "intro": "intros/dance-of-the-dawn.mp3",
+      "language": "ja",
+      "note": "Historical figure theme song (batch: history 2). Generated with ACE Music V1 Flash, Japanese lyrics. Puck DJ intro with a short Ame-no-Uzume explainer (intro-43, 31.8s), recorded 2026-12-13 for radio use 2026-12-24.",
+      "scene": "Ame-no-Uzume theme; joyful festive dance song - the goddess whose dance lured Amaterasu out of the cave and brought back the light",
+      "shelf": "歴史・人物",
+      "song": "songs/dance-of-the-dawn.mp3",
+      "song_seconds": 180,
+      "title": "Dance of the Dawn",
+      "vocal": true
+    },
+    {
+      "id": "the-bishop-of-myra",
+      "intro": "intros/the-bishop-of-myra.mp3",
+      "language": "el",
+      "note": "Historical figure theme song (batch: history 2). Generated with ACE Music V1 Flash, Greek lyrics. Puck DJ intro with a short Saint Nicholas explainer (intro-44, 33.8s), recorded 2026-12-13 for radio use 2026-12-25.",
+      "scene": "Saint Nicholas theme; warm hymn-like song - the Greek bishop of Myra whose secret gifts became the origin of Santa Claus",
+      "shelf": "歴史・人物",
+      "song": "songs/the-bishop-of-myra.mp3",
+      "song_seconds": 180,
+      "title": "The Bishop of Myra",
+      "vocal": true
+    },
+    {
+      "hero_id": "HERO_286",
+      "id": "walking-the-map",
+      "intro": "intros/walking-the-map.mp3",
+      "language": "ja",
+      "note": "Historical figure theme song (batch: history 2). Generated with ACE Music V1 Flash, Japanese lyrics. Puck DJ intro with a short Ino Tadataka explainer (intro-45, 28.2s), recorded 2026-12-13 for radio use 2026-12-26.",
+      "scene": "Ino Tadataka theme; steady walking-tempo song - the surveyor who walked all of Japan in his fifties to draw its first accurate map",
+      "shelf": "歴史・人物",
+      "song": "songs/walking-the-map.mp3",
+      "song_seconds": 180,
+      "title": "Walking the Map",
+      "vocal": true
+    },
+    {
+      "hero_id": "HERO_2800",
+      "id": "star-of-alexandria",
+      "intro": "intros/star-of-alexandria.mp3",
+      "language": "el",
+      "note": "Historical figure theme song (batch: history 2). Generated with ACE Music V1 Flash, Greek lyrics. Puck DJ intro with a short Hypatia explainer (intro-46, 33.2s), recorded 2026-12-13 for radio use 2026-12-28.",
+      "scene": "Hypatia theme; luminous scholarly song - the philosopher and astronomer of Alexandria who taught under the stars",
+      "shelf": "歴史・人物",
+      "song": "songs/star-of-alexandria.mp3",
+      "song_seconds": 180,
+      "title": "Star of Alexandria",
+      "vocal": true
+    },
+    {
+      "hero_id": "HERO_025",
+      "id": "light-in-the-dark",
+      "intro": "intros/light-in-the-dark.mp3",
+      "language": "pl",
+      "note": "Historical figure theme song (batch: history 2). Generated with ACE Music V1 Flash, Polish lyrics. Puck DJ intro with a short Marie Curie explainer (intro-47, 28.1s), recorded 2026-12-13 for radio use 2026-12-29.",
+      "scene": "Marie Curie theme; glowing ballad - the Polish physicist who discovered radium and polonium and won two Nobel Prizes",
+      "shelf": "歴史・人物",
+      "song": "songs/light-in-the-dark.mp3",
+      "song_seconds": 180,
+      "title": "Light in the Dark",
+      "vocal": true
     }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-13"
 }
